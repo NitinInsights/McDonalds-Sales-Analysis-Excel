@@ -179,7 +179,7 @@ Add your final Excel dashboard screenshot to the repository using this suggested
 
 Then display it here:
 
-![McDonald's Sales Dashboard](Dashboard-Screenshots/mcdonalds_dashboard.png)
+![McDonald's Sales Dashboard](McDonald's Sales Analysis.png)
 
 ## 🚀 Project Outcome
 
